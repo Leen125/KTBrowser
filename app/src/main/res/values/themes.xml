@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Only for Liquid Glass Browser -->
+    <style name="Theme.KTBrowser" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:navigationBarColor">@color/surface_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    
+    <!-- Liquid Glass Card Style -->
+    <style name="LiquidGlassCard">
+        <item name="android:background">@drawable/liquid_glass_background</item>
+        <item name="android:elevation">8dp</item>
+    </style>
+    
+    <!-- Address Bar Style -->
+    <style name="AddressBarStyle">
+        <item name="android:background">@drawable/address_bar_background</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+    
+    <!-- Toolbar Button Style -->
+    <style name="ToolbarButton">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:tint">@color/icon_tint_light</item>
+    </style>
+    
+    <!-- Tab Item Style -->
+    <style name="TabItem">
+        <item name="android:background">@drawable/tab_item_background</item>
+        <item name="android:padding">12dp</item>
+    </style>
+</resources>

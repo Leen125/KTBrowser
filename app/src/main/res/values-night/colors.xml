@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="liquid_glass_start">#30FFFFFF</color>
+    <color name="liquid_glass_end">#10FFFFFF</color>
+    <color name="liquid_glass_border">#20FFFFFF</color>
+    <color name="liquid_glass_shadow">#40000000</color>
+    
+    <color name="primary">#0A84FF</color>
+    <color name="primary_variant">#0056B3</color>
+    <color name="secondary">#5E5CE6</color>
+    <color name="background_dark">#000000</color>
+    <color name="background_light">#1C1C1E</color>
+    
+    <color name="surface_dark">#2C2C2E</color>
+    <color name="surface_light">#1C1C1E</color>
+    
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_primary_light">#FFFFFF</color>
+    <color name="text_secondary_dark">#8E8E93</color>
+    <color name="text_secondary_light">#8E8E93</color>
+    
+    <color name="icon_tint_dark">#FFFFFF</color>
+    <color name="icon_tint_light">#FFFFFF</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    
+    <color name="safe_area_top">#000000</color>
+    <color name="safe_area_bottom">#1C1C1E</color>
+    
+    <color name="progress_tint">#0A84FF</color>
+    <color name="search_bar_bg">#2C2C2E</color>
+    <color name="divider">#3C3C43</color>
+</resources>

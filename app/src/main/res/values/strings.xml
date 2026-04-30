@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KTBrowser</string>
+    <string name="homepage">https://www.bing.com</string>
+    <string name="default_search_url">https://www.bing.com/search?q=%s</string>
+    
+    <!-- Toolbar -->
+    <string name="back">返回</string>
+    <string name="forward">前进</string>
+    <string name="refresh">刷新</string>
+    <string name="home">主页</string>
+    <string name="tabs">标签页</string>
+    <string name="menu">菜单</string>
+    <string name="bookmarks">书签</string>
+    <string name="share">分享</string>
+    <string name="close">关闭</string>
+    
+    <!-- Address Bar -->
+    <string name="search_or_url">搜索或输入网址</string>
+    <string name="clear">清除</string>
+    <string name="cancel">取消</string>
+    
+    <!-- Tabs -->
+    <string name="new_tab">新建标签页</string>
+    <string name="close_tab">关闭标签页</string>
+    <string name="tab_count">%d 个标签页</string>
+    <string name="empty_tabs">暂无标签页</string>
+    
+    <!-- Settings -->
+    <string name="settings">设置</string>
+    <string name="clear_data">清除数据</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+    <string name="version_info">版本</string>
+    <string name="app_description">一款简洁、高效、注重隐私的移动浏览器，采用液态玻璃设计风格，为您提供舒适的浏览体验。</string>
+    
+    <!-- About Section -->
+    <string name="author">作者</string>
+    <string name="author_name">Leen125</string>
+    <string name="email">邮箱</string>
+    <string name="author_email">3485706096@qq.com</string>
+    <string name="website">网站</string>
+    <string name="author_website">www.leen125.icu</string>
+    
+    <!-- Browser Settings -->
+    <string name="browser_settings">浏览器设置</string>
+    <string name="enable_javascript">启用 JavaScript</string>
+    <string name="enable_javascript_desc">允许网页执行脚本</string>
+    <string name="block_popups">拦截弹窗</string>
+    <string name="block_popups_desc">阻止网页弹出新窗口</string>
+    <string name="dark_mode">深色模式</string>
+    <string name="dark_mode_desc">以深色主题显示网页</string>
+    <string name="homepage_setting">主页</string>
+    <string name="homepage_setting_desc">设置浏览器启动页面</string>
+    <string name="homepage_default">https://www.bing.com</string>
+    <string name="enter_homepage">输入主页网址</string>
+    <string name="save">保存</string>
+    <string name="homepage_saved">主页已保存</string>
+    
+    <!-- Data Management -->
+    <string name="data_management">数据管理</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="clear_cookies">清除 Cookies</string>
+    <string name="calculating">计算中…</string>
+    <string name="cache_cleared">缓存已清除</string>
+    <string name="cookies_cleared">Cookies 已清除</string>
+    
+    <!-- Actions -->
+    <string name="loading">加载中…</string>
+    <string name="load_failed">加载失败</string>
+    <string name="page_loaded">页面已加载</string>
+    <string name="copied">已复制</string>
+    
+    <!-- Bookmarks -->
+    <string name="add_bookmark">添加书签</string>
+    <string name="remove_bookmark">移除书签</string>
+    <string name="bookmark_added">书签已添加</string>
+    <string name="bookmark_removed">书签已移除</string>
+    
+    <!-- Errors -->
+    <string name="error_network">网络错误</string>
+    <string name="error_page">页面加载失败</string>
+    <string name="error_retry">点击重试</string>
+</resources>
